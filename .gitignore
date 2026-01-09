@@ -1,0 +1,5 @@
+venv/
+__pycache__/
+input.txt
+output.txt
+TextsAll-1230.xlsx
